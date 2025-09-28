@@ -1,0 +1,20 @@
+name = "HopfieldModel"
+uuid = "58973e25-7d9c-4638-9c91-11eabef43f1b"
+authors = ["Jan Kocka <kockahonza@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+ChunkSplitters = "ae650224-84b6-46f8-82ea-d812ca08434e"
+Combinatorics = "861a8166-3701-5b0c-9a16-15d98fcdc6aa"
+Cthulhu = "f68482b8-f384-11e8-15f7-abe071a5a75f"
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+Geppetto = "7616020f-7d25-45ac-879d-3d4711576aab"
+JLD2 = "033835bb-8acc-5ee8-8aae-3f567f8a3819"
+MLDatasets = "eb30cadb-4394-5ae3-aed4-317e484a6458"
+OhMyThreads = "67456a42-1dca-4109-a031-0a68de7e3ad5"
+Optim = "429524aa-4258-5aef-a3af-852621145aeb"
+Optimization = "7f7a1694-90dd-40f0-9382-eb1efda571ba"
+Revise = "295af30f-e4ad-537b-8983-00126c2a3abe"
+StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
+TensorOperations = "6aa20fa7-93e2-5fca-9bc0-fbd0db3c71a2"
